@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good evening, I'm AlejandroM64984
 
-<!--
-**AlejandroM64984/AlejandroM64984** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Runs on caffeine and curiosity. Site reliability engineer.
 
-Here are some ideas to get you started:
+> Good morning! I'm a data scientist. Building with Swift. Speaks Japanese, Thai & a bit of Greek. 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I have a folder called misc that I never open.
+- distributed systems
+- web performance
+- Python
+- 🌱 Learning Czech and Portuguese
+- 🎯 Interested in distributed systems and web performance
+- 💬 Ask me about CSS
